@@ -55,7 +55,7 @@ public:
      *
      * \sa SpecificDocument::isValid()
      */
-    Q_REQUIRED_RESULT Syndication::SpecificDocumentPtr parse(const Syndication::DocumentSource &source) const override;
+    [[nodiscard]] Syndication::SpecificDocumentPtr parse(const Syndication::DocumentSource &source) const override;
 
     /*!
      * returns the format string for this parser implementation, which is
@@ -63,7 +63,7 @@ public:
      *
      * Returns \c "atom"
      */
-    Q_REQUIRED_RESULT QString format() const override;
+    [[nodiscard]] QString format() const override;
 
 private:
     Parser(const Parser &other);

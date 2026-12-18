@@ -13,7 +13,7 @@ namespace Syndication
 {
 namespace LoaderUtil
 {
-Q_REQUIRED_RESULT SYNDICATION_TESTS_EXPORT QUrl parseFeed(const QByteArray &data, const QUrl &url);
+[[nodiscard]] SYNDICATION_TESTS_EXPORT QUrl parseFeed(const QByteArray &data, const QUrl &url);
 }
 }
 

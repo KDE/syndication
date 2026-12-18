@@ -54,7 +54,7 @@ public:
      * Returns the category term as plain text (no HTML, "&", "<" etc. are
      * unescaped!)
      */
-    Q_REQUIRED_RESULT QString term() const;
+    [[nodiscard]] QString term() const;
 
     /*!
      * naming scheme the category term is part of. (optional)
@@ -65,7 +65,7 @@ public:
      * Returns a URI representing the scheme, or a null string
      * if not specified
      */
-    Q_REQUIRED_RESULT QString scheme() const;
+    [[nodiscard]] QString scheme() const;
 
     /*!
      * Label of the category (optional).
@@ -78,12 +78,12 @@ public:
      * Returns the label as plain text (no HTML, "&", "<" etc. are
      * unescaped!), or a null string if not specified
      */
-    Q_REQUIRED_RESULT QString label() const;
+    [[nodiscard]] QString label() const;
 
     /*!
      * description of this category object for debugging purposes
      */
-    Q_REQUIRED_RESULT QString debugInfo() const;
+    [[nodiscard]] QString debugInfo() const;
 };
 
 } // namespace Atom

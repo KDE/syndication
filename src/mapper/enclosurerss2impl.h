@@ -22,17 +22,17 @@ class EnclosureRSS2Impl : public Syndication::Enclosure
 public:
     explicit EnclosureRSS2Impl(const Syndication::RSS2::Item &item, const Syndication::RSS2::Enclosure &enc);
 
-    Q_REQUIRED_RESULT bool isNull() const override;
+    [[nodiscard]] bool isNull() const override;
 
-    Q_REQUIRED_RESULT QString url() const override;
+    [[nodiscard]] QString url() const override;
 
-    Q_REQUIRED_RESULT QString title() const override;
+    [[nodiscard]] QString title() const override;
 
-    Q_REQUIRED_RESULT QString type() const override;
+    [[nodiscard]] QString type() const override;
 
-    Q_REQUIRED_RESULT uint length() const override;
+    [[nodiscard]] uint length() const override;
 
-    Q_REQUIRED_RESULT uint duration() const override;
+    [[nodiscard]] uint duration() const override;
 
 private:
     Syndication::RSS2::Item m_item;

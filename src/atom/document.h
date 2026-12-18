@@ -73,27 +73,27 @@ public:
      * According to the Atom 1.0 spec, a feed must have an
      * author unless all entries in it have one.
      */
-    Q_REQUIRED_RESULT QList<Person> authors() const;
+    [[nodiscard]] QList<Person> authors() const;
 
     /*!
      * a list of persons who contribute to this feed. (optional)
      */
-    Q_REQUIRED_RESULT QList<Person> contributors() const;
+    [[nodiscard]] QList<Person> contributors() const;
 
     /*!
      * a list of categories this feed is assigned to (optional)
      */
-    Q_REQUIRED_RESULT QList<Category> categories() const;
+    [[nodiscard]] QList<Category> categories() const;
 
     /*!
      * URL of an image serving as a feed icon (optional)
      */
-    Q_REQUIRED_RESULT QString icon() const;
+    [[nodiscard]] QString icon() const;
 
     /*!
      * URL of an image serving as a feed logo (optional)
      */
-    Q_REQUIRED_RESULT QString logo() const;
+    [[nodiscard]] QString logo() const;
 
     /*!
      * a string that unambiguously identifies the feed (required)
@@ -102,7 +102,7 @@ public:
      * a valid URI (which is neither checked nor enforced by this parser)
      *
      */
-    Q_REQUIRED_RESULT QString id() const;
+    [[nodiscard]] QString id() const;
 
     /*!
      * copyright information (optional)
@@ -110,14 +110,14 @@ public:
      * Returns copyright information for the feed (intended for human
      * readers), or a null string if not specified
      */
-    Q_REQUIRED_RESULT QString rights() const;
+    [[nodiscard]] QString rights() const;
 
     /*!
      * feed title (required).
      *
      * Returns title string as HTML.
      */
-    Q_REQUIRED_RESULT QString title() const;
+    [[nodiscard]] QString title() const;
 
     /*!
      * description or subtitle of the feed (optional).
@@ -125,7 +125,7 @@ public:
      * Returns subtitle string as HTML, or a null string
      * if not specified in the feed.
      */
-    Q_REQUIRED_RESULT QString subtitle() const;
+    [[nodiscard]] QString subtitle() const;
 
     /*!
      * description of the agent used to generate the feed. See
@@ -134,44 +134,44 @@ public:
      * Returns description of the generator, or a null Generator object
      * if not specified in the feed.
      */
-    Q_REQUIRED_RESULT Generator generator() const;
+    [[nodiscard]] Generator generator() const;
 
     /*!
      * The datetime of the last modification of the feed content.
      *
      * Returns the modification date in seconds since epoch
      */
-    Q_REQUIRED_RESULT time_t updated() const;
+    [[nodiscard]] time_t updated() const;
 
     /*!
      * a list of links. See Link for more information on
      * link types.
      */
-    Q_REQUIRED_RESULT QList<Link> links() const;
+    [[nodiscard]] QList<Link> links() const;
 
     /*!
      * a list of the entries (items) in this feed.
      */
-    Q_REQUIRED_RESULT QList<Entry> entries() const;
+    [[nodiscard]] QList<Entry> entries() const;
 
     /*!
      * returns all child elements of this feed not covered by this class.
      * This can be used to access additional metadata from Atom extensions.
      */
-    Q_REQUIRED_RESULT QList<QDomElement> unhandledElements() const;
+    [[nodiscard]] QList<QDomElement> unhandledElements() const;
 
     /*!
      * returns a description of this feed document for debugging
      * purposes.
      */
-    Q_REQUIRED_RESULT QString debugInfo() const override;
+    [[nodiscard]] QString debugInfo() const override;
 
     /*!
      * returns whether this document is valid or not.
      * Invalid documents do not contain any useful
      * information.
      */
-    Q_REQUIRED_RESULT bool isValid() const override;
+    [[nodiscard]] bool isValid() const override;
 };
 
 /*!
@@ -211,13 +211,13 @@ public:
     /*!
      * returns the single entry described in the source.
      */
-    Q_REQUIRED_RESULT Entry entry() const;
+    [[nodiscard]] Entry entry() const;
 
     /*!
      * returns a description of this entry document for debugging
      * purposes.
      */
-    Q_REQUIRED_RESULT QString debugInfo() const override;
+    [[nodiscard]] QString debugInfo() const override;
 
     /*!
      * returns whether this document is valid or not.
@@ -225,7 +225,7 @@ public:
      * Invalid documents do not contain any useful
      * information.
      */
-    Q_REQUIRED_RESULT bool isValid() const override;
+    [[nodiscard]] bool isValid() const override;
 };
 
 } // namespace Atom

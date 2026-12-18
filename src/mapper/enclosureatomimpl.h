@@ -21,17 +21,17 @@ class EnclosureAtomImpl : public Syndication::Enclosure
 public:
     explicit EnclosureAtomImpl(const Syndication::Atom::Link &link);
 
-    Q_REQUIRED_RESULT bool isNull() const override;
+    [[nodiscard]] bool isNull() const override;
 
-    Q_REQUIRED_RESULT QString url() const override;
+    [[nodiscard]] QString url() const override;
 
-    Q_REQUIRED_RESULT QString title() const override;
+    [[nodiscard]] QString title() const override;
 
-    Q_REQUIRED_RESULT QString type() const override;
+    [[nodiscard]] QString type() const override;
 
-    Q_REQUIRED_RESULT uint length() const override;
+    [[nodiscard]] uint length() const override;
 
-    Q_REQUIRED_RESULT uint duration() const override;
+    [[nodiscard]] uint duration() const override;
 
 private:
     Syndication::Atom::Link m_link;

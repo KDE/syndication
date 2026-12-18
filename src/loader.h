@@ -130,19 +130,19 @@ public:
     /*!
      * Retrieves the error code of the last loading process (if any).
      */
-    Q_REQUIRED_RESULT ErrorCode errorCode() const;
+    [[nodiscard]] ErrorCode errorCode() const;
 
     /*!
      * the error code returned from the retriever.
      * Use this if you use your custom retriever implementation and
      * need the specific error, not covered by errorCode().
      */
-    Q_REQUIRED_RESULT int retrieverError() const;
+    [[nodiscard]] int retrieverError() const;
 
     /*!
      * returns the URL of a feed discovered in the feed source
      */
-    Q_REQUIRED_RESULT QUrl discoveredFeedURL() const;
+    [[nodiscard]] QUrl discoveredFeedURL() const;
 
     /*!
      * aborts the loading process

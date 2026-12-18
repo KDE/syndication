@@ -70,24 +70,24 @@ public:
      * the list of authors of the containing feed is used. That list
      * is set by setFeedAuthors().
      */
-    Q_REQUIRED_RESULT QList<Person> authors() const;
+    [[nodiscard]] QList<Person> authors() const;
 
     /*!
      * a list of categories this entry is filed to (optional)
      */
-    Q_REQUIRED_RESULT QList<Category> categories() const;
+    [[nodiscard]] QList<Category> categories() const;
 
     /*!
      * list of persons contributing to this entry (optional)
      */
-    Q_REQUIRED_RESULT QList<Person> contributors() const;
+    [[nodiscard]] QList<Person> contributors() const;
 
     /*!
      * ID of the article. (required)
      * The ID must be unique inside this feed. The atom spec defines it as a
      * URI (which is not enforced by this parser)
      */
-    Q_REQUIRED_RESULT QString id() const;
+    [[nodiscard]] QString id() const;
 
     /*!
      * links pointing to associated web sites and other resources.
@@ -96,7 +96,7 @@ public:
      * Otherwise, it must contain at least one link with
      * a \c rel value of \c "alternate". (see Link).
      */
-    Q_REQUIRED_RESULT QList<Link> links() const;
+    [[nodiscard]] QList<Link> links() const;
 
     /*!
      * copyright information (optional)
@@ -104,7 +104,7 @@ public:
      * Returns copyright information for the entry (intended for human
      * readers), or a null string if not specified
      */
-    Q_REQUIRED_RESULT QString rights() const;
+    [[nodiscard]] QString rights() const;
 
     /*!
      * source description of the content (optional)
@@ -115,21 +115,21 @@ public:
      * Returns source description, or a null object if not
      * specified
      */
-    Q_REQUIRED_RESULT Source source() const;
+    [[nodiscard]] Source source() const;
 
     /*!
      * The datetime of the publication of this entry (optional).
      *
      * Returns the publication date in seconds since epoch
      */
-    Q_REQUIRED_RESULT time_t published() const;
+    [[nodiscard]] time_t published() const;
 
     /*!
      * The datetime of the last modification of this entry (required).
      *
      * Returns the modification date in seconds since epoch
      */
-    Q_REQUIRED_RESULT time_t updated() const;
+    [[nodiscard]] time_t updated() const;
 
     /*!
      * a short summary, abstract or excerpt of an entry. (optional)
@@ -138,14 +138,14 @@ public:
      *
      * Returns the summary as HTML, or a null string if not specified
      */
-    Q_REQUIRED_RESULT QString summary() const;
+    [[nodiscard]] QString summary() const;
 
     /*!
      * title of the entry (required).
      *
      * Returns the title as HTML
      */
-    Q_REQUIRED_RESULT QString title() const;
+    [[nodiscard]] QString title() const;
 
     /*!
      * content of the entry (optional)
@@ -153,13 +153,13 @@ public:
      *
      * Returns entry content, or a null content object if not specified
      */
-    Q_REQUIRED_RESULT Content content() const;
+    [[nodiscard]] Content content() const;
 
     /*!
      * returns all child elements of this entry not covered by this class.
      * This can be used to access additional metadata from Atom extensions.
      */
-    Q_REQUIRED_RESULT QList<QDomElement> unhandledElements() const;
+    [[nodiscard]] QList<QDomElement> unhandledElements() const;
 
     /*!
      * Sets the list of the containing feed's authors, which will be used
@@ -175,7 +175,7 @@ public:
      *
      * Returns debug string
      */
-    Q_REQUIRED_RESULT QString debugInfo() const;
+    [[nodiscard]] QString debugInfo() const;
 
 private:
     QList<Person> m_feedAuthors;

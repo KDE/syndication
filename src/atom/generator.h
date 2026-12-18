@@ -44,22 +44,22 @@ public:
     /*!
      * A URI for the generator (e.g. its homepage) (optional)
      */
-    Q_REQUIRED_RESULT QString uri() const;
+    [[nodiscard]] QString uri() const;
 
     /*!
      * version of the agent (optional)
      */
-    Q_REQUIRED_RESULT QString version() const;
+    [[nodiscard]] QString version() const;
 
     /*!
      * human-readable name of the generator. (optional)
      */
-    Q_REQUIRED_RESULT QString name() const;
+    [[nodiscard]] QString name() const;
 
     /*!
      * a description of this generator for debugging purposes.
      */
-    Q_REQUIRED_RESULT QString debugInfo() const;
+    [[nodiscard]] QString debugInfo() const;
 };
 
 } // namespace Atom

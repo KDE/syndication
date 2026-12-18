@@ -95,7 +95,7 @@ public:
      * Returns the content type. If no type is specified, "text" (the
      * default) is returned.
      */
-    Q_REQUIRED_RESULT QString type() const;
+    [[nodiscard]] QString type() const;
 
     /*!
      * If src() is set, the content of this entry is not contained in the
@@ -108,7 +108,7 @@ public:
      * Returns a null string if the content is contained in the feed
      * source, or a URL linking to the remote content
      */
-    Q_REQUIRED_RESULT QString src() const;
+    [[nodiscard]] QString src() const;
 
     /*!
      * returns the content as string. If the content format is Text, the
@@ -119,56 +119,56 @@ public:
      * the content is either binary content or not contained but linked
      * (see isContained())
      */
-    Q_REQUIRED_RESULT QString asString() const;
+    [[nodiscard]] QString asString() const;
 
     /*!
      * Returns byte array containing the embedded binary data, or
      * an empty array if the content is not in binary format
      */
-    Q_REQUIRED_RESULT QByteArray asByteArray() const;
+    [[nodiscard]] QByteArray asByteArray() const;
 
     /*!
      * returns the content format
      */
-    Q_REQUIRED_RESULT Format format() const;
+    [[nodiscard]] Format format() const;
 
     /*!
      * returns whether the content is contained in the feed source,
      * or not. If it is not contained, src() provides a URL to the
      * content.
      */
-    Q_REQUIRED_RESULT bool isContained() const;
+    [[nodiscard]] bool isContained() const;
 
     /*!
      * returns whether the content is embedded XML.
      * Use element() to access the DOM tree, or asString() to get the XML
      * as string.
      */
-    Q_REQUIRED_RESULT bool isXML() const;
+    [[nodiscard]] bool isXML() const;
 
     /*!
      * returns whether the content is binary content or not.
      * Use asByteArray() to access it.
      */
-    Q_REQUIRED_RESULT bool isBinary() const;
+    [[nodiscard]] bool isBinary() const;
 
     /*!
      * returns whether the content is plain text or not.
      * Use asString() to access it.
      */
-    Q_REQUIRED_RESULT bool isPlainText() const;
+    [[nodiscard]] bool isPlainText() const;
 
     /*!
      * returns whether the content is escaped HTML or not
      * Use asString() to access it
      */
-    Q_REQUIRED_RESULT bool isEscapedHTML() const;
+    [[nodiscard]] bool isEscapedHTML() const;
 
     /*!
      * returns a description of the content object
      * for debugging purposes
      */
-    Q_REQUIRED_RESULT QString debugInfo() const;
+    [[nodiscard]] QString debugInfo() const;
 
 private:
     class ContentPrivate;

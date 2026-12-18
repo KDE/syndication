@@ -49,28 +49,28 @@ public:
      *
      * Returns a human-readable name of the person
      */
-    Q_REQUIRED_RESULT QString name() const;
+    [[nodiscard]] QString name() const;
 
     /*!
      * A URI associated with the person (optional). Usually the homepage.
      *
      * Returns the URI of the person, or a null string if not specified
      */
-    Q_REQUIRED_RESULT QString uri() const;
+    [[nodiscard]] QString uri() const;
 
     /*!
      * returns an e-mail address associated with the person. (optional)
      *
      * Returns an e-mail address, or a null string if not specified
      */
-    Q_REQUIRED_RESULT QString email() const;
+    [[nodiscard]] QString email() const;
 
     /*!
      * description for debugging purposes
      *
      * Returns debug string
      */
-    Q_REQUIRED_RESULT QString debugInfo() const;
+    [[nodiscard]] QString debugInfo() const;
 };
 
 } // namespace Atom

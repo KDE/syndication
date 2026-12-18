@@ -75,14 +75,14 @@ public:
     /*!
      * Returns the feed source as byte array.
      */
-    Q_REQUIRED_RESULT QByteArray asByteArray() const;
+    [[nodiscard]] QByteArray asByteArray() const;
 
     /*!
      * returns the size the source array in bytes.
      *
      * See also QByteArray::size()
      */
-    Q_REQUIRED_RESULT unsigned int size() const;
+    [[nodiscard]] unsigned int size() const;
 
     /*!
      * Calculates a hash value for the source array.
@@ -94,7 +94,7 @@ public:
      * Returns the hash calculated from the source, 0 if the
      * source is empty
      */
-    Q_REQUIRED_RESULT unsigned int hash() const;
+    [[nodiscard]] unsigned int hash() const;
 
     /*!
      * Returns the feed source as DOM document.
@@ -107,12 +107,12 @@ public:
      *
      * Returns the XML representation parsed from the raw source
      */
-    Q_REQUIRED_RESULT QDomDocument asDomDocument() const;
+    [[nodiscard]] QDomDocument asDomDocument() const;
 
     /*!
      * returns the URL the document source was loaded from
      */
-    Q_REQUIRED_RESULT QString url() const;
+    [[nodiscard]] QString url() const;
 
 private:
     class DocumentSourcePrivate;

@@ -84,7 +84,7 @@ public:
      * Returns \c true if isNull() is true for the wrapped element,
      * \c false otherwise
      */
-    Q_REQUIRED_RESULT bool isNull() const;
+    [[nodiscard]] bool isNull() const;
 
     /*!
      * Returns the xml:base value to be used for the wrapped element.
@@ -93,7 +93,7 @@ public:
      * relative references found in its scope (its own element and all
      * descendants). (See also completeURI())
      */
-    Q_REQUIRED_RESULT QString xmlBase() const;
+    [[nodiscard]] QString xmlBase() const;
 
     /*!
      * Returns the xml:lang value to be used for the wrapped element.
@@ -101,7 +101,7 @@ public:
      * The xml:lang attribute indicates the natural language for its element
      * and all descendants.
      */
-    Q_REQUIRED_RESULT QString xmlLang() const;
+    [[nodiscard]] QString xmlLang() const;
 
     /*!
      * Completes relative URIs with a prefix specified via xml:base.
@@ -124,7 +124,7 @@ public:
      * xml:base is set in the scope of this element, \a uri is returned
      * unmodified.
      */
-    Q_REQUIRED_RESULT QString completeURI(const QString &uri) const;
+    [[nodiscard]] QString completeURI(const QString &uri) const;
 
     /*!
      * Extracts the text from a child element, respecting namespaces.
@@ -151,7 +151,7 @@ public:
      * Returns the (trimmed) text content of \c localName, or a null string
      * if there is no such tag
      */
-    Q_REQUIRED_RESULT QString extractElementTextNS(const QString &namespaceURI, const QString &localName) const;
+    [[nodiscard]] QString extractElementTextNS(const QString &namespaceURI, const QString &localName) const;
 
     /*!
      * Extracts the text from a child element, ignoring namespaces.
@@ -170,7 +170,7 @@ public:
      * Returns the (trimmed) text content of \a tagName, or a null string if
      * there is no such tag
      */
-    Q_REQUIRED_RESULT QString extractElementText(const QString &tagName) const;
+    [[nodiscard]] QString extractElementText(const QString &tagName) const;
 
     /*!
      * Returns all child elements with tag name \a tagName
@@ -182,7 +182,7 @@ public:
      *
      * Returns a list of child elements with the given tag name
      */
-    Q_REQUIRED_RESULT QList<QDomElement> elementsByTagName(const QString &tagName) const;
+    [[nodiscard]] QList<QDomElement> elementsByTagName(const QString &tagName) const;
 
     /*!
      * Returns the child nodes of the wrapped element as XML.
@@ -191,7 +191,7 @@ public:
      *
      * Returns XML serialization of the wrapped element's children
      */
-    Q_REQUIRED_RESULT QString childNodesAsXML() const;
+    [[nodiscard]] QString childNodesAsXML() const;
 
     /*!
      * Concatenates the XML representations of all children.
@@ -212,7 +212,7 @@ public:
      *
      * Returns XML serialization of parent's children
      */
-    Q_REQUIRED_RESULT static QString childNodesAsXML(const QDomElement &parent);
+    [[nodiscard]] static QString childNodesAsXML(const QDomElement &parent);
 
     /*!
      * Returns all child elements with tag name \a tagName
@@ -229,7 +229,7 @@ public:
      * Returns a list of child elements with the given namespace URI
      * and tag name
      */
-    Q_REQUIRED_RESULT QList<QDomElement> elementsByTagNameNS(const QString &nsURI, const QString &tagName) const;
+    [[nodiscard]] QList<QDomElement> elementsByTagNameNS(const QString &nsURI, const QString &tagName) const;
 
     /*!
      * Searches the direct children of the wrapped element for an element
@@ -243,14 +243,14 @@ public:
      * Returns the first child element with the given namespace URI and tag
      * name, or a null element if no such element was found.
      */
-    Q_REQUIRED_RESULT QDomElement firstElementByTagNameNS(const QString &nsURI, const QString &tagName) const;
+    [[nodiscard]] QDomElement firstElementByTagNameNS(const QString &nsURI, const QString &tagName) const;
 
     /*!
      * Returns the wrapped element's text or an empty string.
      *
      * For more information, see QDomElement::text();
      */
-    Q_REQUIRED_RESULT QString text() const;
+    [[nodiscard]] QString text() const;
 
     /*!
      * Returns the attribute called name.
@@ -263,7 +263,7 @@ public:
      *
      * \a defValue the default value
      */
-    Q_REQUIRED_RESULT QString attribute(const QString &name, const QString &defValue = QString()) const;
+    [[nodiscard]] QString attribute(const QString &name, const QString &defValue = QString()) const;
 
     /*!
      * Returns the attribute with the local name \a localName and the
@@ -278,7 +278,7 @@ public:
      *
      * \a defValue the default value
      */
-    Q_REQUIRED_RESULT QString attributeNS(const QString &nsURI, const QString &localName, const QString &defValue = QString()) const;
+    [[nodiscard]] QString attributeNS(const QString &nsURI, const QString &localName, const QString &defValue = QString()) const;
 
     /*!
      * Returns \c true if this element has an attribute called \a name;
@@ -286,7 +286,7 @@ public:
      *
      * \a name the attribute name (without namespace)
      */
-    Q_REQUIRED_RESULT bool hasAttribute(const QString &name) const;
+    [[nodiscard]] bool hasAttribute(const QString &name) const;
 
     /*!
      * Returns \c true if this element has an attribute with the local name
@@ -296,7 +296,7 @@ public:
      *
      * \a localName local attribute name
      */
-    Q_REQUIRED_RESULT bool hasAttributeNS(const QString &nsURI, const QString &localName) const;
+    [[nodiscard]] bool hasAttributeNS(const QString &nsURI, const QString &localName) const;
 
 private:
     class ElementWrapperPrivate;

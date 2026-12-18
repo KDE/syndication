@@ -21,13 +21,13 @@ class CategoryAtomImpl : public Syndication::Category
 public:
     explicit CategoryAtomImpl(const Syndication::Atom::Category &category);
 
-    Q_REQUIRED_RESULT bool isNull() const override;
+    [[nodiscard]] bool isNull() const override;
 
-    Q_REQUIRED_RESULT QString term() const override;
+    [[nodiscard]] QString term() const override;
 
-    Q_REQUIRED_RESULT QString scheme() const override;
+    [[nodiscard]] QString scheme() const override;
 
-    Q_REQUIRED_RESULT QString label() const override;
+    [[nodiscard]] QString label() const override;
 
 private:
     Syndication::Atom::Category m_category;

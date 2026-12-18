@@ -21,13 +21,13 @@ class CategoryRSS2Impl : public Syndication::Category
 public:
     explicit CategoryRSS2Impl(const Syndication::RSS2::Category &category);
 
-    Q_REQUIRED_RESULT bool isNull() const override;
+    [[nodiscard]] bool isNull() const override;
 
-    Q_REQUIRED_RESULT QString term() const override;
+    [[nodiscard]] QString term() const override;
 
-    Q_REQUIRED_RESULT QString label() const override;
+    [[nodiscard]] QString label() const override;
 
-    Q_REQUIRED_RESULT QString scheme() const override;
+    [[nodiscard]] QString scheme() const override;
 
 private:
     Syndication::RSS2::Category m_category;

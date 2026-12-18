@@ -25,19 +25,19 @@ public:
     PersonImpl();
     PersonImpl(const QString &name, const QString &uri, const QString &email);
 
-    Q_REQUIRED_RESULT bool isNull() const override
+    [[nodiscard]] bool isNull() const override
     {
         return m_null;
     }
-    Q_REQUIRED_RESULT QString name() const override
+    [[nodiscard]] QString name() const override
     {
         return m_name;
     }
-    Q_REQUIRED_RESULT QString uri() const override
+    [[nodiscard]] QString uri() const override
     {
         return m_uri;
     }
-    Q_REQUIRED_RESULT QString email() const override
+    [[nodiscard]] QString email() const override
     {
         return m_email;
     }

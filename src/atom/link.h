@@ -45,7 +45,7 @@ public:
     /*!
      * URL of the referenced resource (required)
      */
-    Q_REQUIRED_RESULT QString href() const;
+    [[nodiscard]] QString href() const;
 
     /*!
      * the relation between the feed/entry and the linked resource.
@@ -71,7 +71,7 @@ public:
      * Returns the rel value specified in the feed. Default value is
      * \c "alternate"
      */
-    Q_REQUIRED_RESULT QString rel() const;
+    [[nodiscard]] QString rel() const;
 
     /*!
      * MIME type of the linked resource. (optional)
@@ -79,7 +79,7 @@ public:
      * Returns MIME type following (e.g., "text/html", "audio/mpeg"),
      * or a null string if not set
      */
-    Q_REQUIRED_RESULT QString type() const;
+    [[nodiscard]] QString type() const;
 
     /*!
      * the language of the linked resource. (optional)
@@ -89,7 +89,7 @@ public:
      * Returns a language tag as defined in RFC 3066,
      * or a null string if not specified
      */
-    Q_REQUIRED_RESULT QString hrefLanguage() const;
+    [[nodiscard]] QString hrefLanguage() const;
 
     /*!
      * human-readable information about the link. (optional)
@@ -97,21 +97,21 @@ public:
      * Returns the link title as plain text ("<", "&" are text, not
      * markup!), or a null string if not specified
      */
-    Q_REQUIRED_RESULT QString title() const;
+    [[nodiscard]] QString title() const;
 
     /*!
      * size of the linked resource in bytes. (optional)
      *
      * Returns file size in bytes, or 0 if not specified
      */
-    Q_REQUIRED_RESULT uint length() const;
+    [[nodiscard]] uint length() const;
 
     /*!
      * description of the link object for debugging purposes
      *
      * Returns debug string
      */
-    Q_REQUIRED_RESULT QString debugInfo() const;
+    [[nodiscard]] QString debugInfo() const;
 };
 
 } // namespace Atom
